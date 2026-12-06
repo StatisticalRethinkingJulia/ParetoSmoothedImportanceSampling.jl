@@ -1,7 +1,7 @@
 name = "ParetoSmoothedImportanceSampling"
 uuid = "98f080ec-61e2-11eb-1c7b-31ea1097256f"
 authors = ["@alvaro1101, Rob J Goedman <goedman@icloud.com>"]
-version = "1.7.0"
+version = "1.7.1"
 
 [deps]
 CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
@@ -22,7 +22,7 @@ DataFrames = "1.4"
 Distributions = "0.25"
 JSON = "0.21, 1"
 #StanSample = "7"
-StatsFuns = "1.0"
+StatsFuns = "1, 2"
 julia = "1.10"
 
 [extras]
