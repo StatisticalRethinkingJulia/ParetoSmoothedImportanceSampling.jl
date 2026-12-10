@@ -1,15 +1,21 @@
+# After a version is registered in General: tag it and make a GitHub release.
 name: TagBot
+
 on:
   issue_comment:
     types:
       - created
-  workflow_dispatch:    
+  workflow_dispatch:
+
 jobs:
   TagBot:
     if: github.event_name == 'workflow_dispatch' || github.actor == 'JuliaTagBot'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write        # push the tag, make the release
+      issues: write          # report releases that need manual tagging
+      pull-requests: read
     steps:
-      - uses: actions/checkout@v1
       - uses: JuliaRegistries/TagBot@v1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}

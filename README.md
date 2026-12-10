@@ -97,7 +97,7 @@ Corresponding R code for the PSIS methods can be found in [R package called
   Technometrics, 51:3, 316-325, DOI: 10.1198/tech.2009.08017
 
 
-[CI-build]: https://github.com/StatisticalRethinkingJulia/ParetoSmoothedImportanceSampling.jl/workflows/CI/badge.svg?branch=master
+[CI-build]: https://github.com/StatisticalRethinkingJulia/ParetoSmoothedImportanceSampling.jl/actions/workflows/CI.yml/badge.svg?branch=master
 
 [issues-url]: https://github.com/StatisticalRethinkingJulia/ParetoSmoothedImportanceSampling.jl/issues
 
