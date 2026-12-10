@@ -62,8 +62,8 @@ function _psislw(lw_out::Array{Float64}, wcpp::Int64, wtrunc::Float64)
             sti = collect(0.5:n2) / n2 
             qq = gpinv(sti, k, sigma)
             qq .= log.(qq .+ expxcutoff)
-            # place the smoothed tail into the output array
-            x[x .> xcutoff] = qq[x2si]
+            # place the smoothed tail into the output array, in the original order
+            x[x .> xcutoff] = qq[invperm(x2si)]
         end
         if wtrunc > 0
             # truncate too large weights

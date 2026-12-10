@@ -1,6 +1,8 @@
 using ParetoSmoothedImportanceSampling, StanSample
 using Test
 
+include(joinpath(@__DIR__, "test_psis.jl"))
+
 if haskey(ENV, "JULIA_CMDSTAN_HOME") || haskey(ENV, "CMDSTAN")
 
     ProjDir = @__DIR__
